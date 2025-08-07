@@ -1,0 +1,42 @@
+export const data = [
+    {
+      question: "Which of the following best describes the concept of recursion?",
+      option1: " Repeating a loop until a condition is false",
+      option2: "A function calling itself to solve a smaller instance of a problem",
+      option3: "Converting code into machine language",
+      option4: " Using multiple functions to solve a problem",
+      ans: 2,
+    },
+    {
+      question: "What is the time complexity of a linear search algorithm in the worst case?",
+      option1: " O(1)",
+      option2: "O(log n)",
+      option3: "O(n)",
+      option4: "O(n²)",
+      ans: 3,
+    },
+    {
+      question: " Which of the following is NOT a principle of structured programming?",
+      option1: "Sequence",
+      option2: "Recursion",
+      option3: "Selection",
+      option4: "Iteration",
+      ans: 2,
+    },
+    {
+      question: "Which of the following sorting algorithms is NOT comparison-based?",
+      option1: "Merge Sort",
+      option2: "Heap Sort",
+      option3: "Quick Sort",
+      option4: "Counting Sort ",
+      ans: 4,
+    },
+    {
+      question: "What is the main purpose of using functions in programming?",
+      option1: " To increase the size of the program",
+      option2: "To remove syntax errors",
+      option3: "To break a program into reusable modules",
+      option4: " To avoid using variables",
+      ans: 3,
+    },
+  ];

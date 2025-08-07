@@ -1,0 +1,9 @@
+*{
+  margin: 0;
+}
+
+body{
+  height: 120vh;
+  background-color: rgba(10, 68, 91, 0.85);
+  font-family: 'poppins';
+}
